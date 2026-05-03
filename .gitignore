@@ -1,0 +1,10 @@
+# Server-specific files
+frontend/.user.ini
+frontend/.htaccess
+frontend/.well-known/
+
+# Logs
+logs/
+
+# PM2
+.pm2/
